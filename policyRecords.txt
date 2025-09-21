@@ -1,0 +1,26 @@
+Jennifer Paden;4334 Garrigan Rd;38138
+Nov 17, 2024;1 year;3C8FY68B72T322831;890401085;Chrysler;PT Cruiser;2002
+Nov 17, 2024;1 year;1505#1970;false
+Mary Jane Smith;344 Loud Rd;38915
+May 08, 2024;6 month;2344;1990;true
+Nov 01, 2024;40 year;208-84-9567;501483633;35;750000
+Nancy Wade;722 Stricklen Ave;38671
+Feb 13, 2025;1 year;1D4GP24R57B255713;721323520;Dodge;Grand Caravan;2007
+Patrick Abbot;698 Camp Antelope Rd;35630
+Apr 4, 2022;35 year;429-99-8571;046288741;40;250000
+Heather Newcomb;9 Washington St;38655
+Jan 05, 2025;1 year;JH4CC2540NC006770;858637739;Acura;Vigor;1992
+Jan 28, 2025;1 year;2437;2010;true
+Aug 05, 2024;50 year;003-80-0559;858637739;25;100000
+Frank Welton;2535 Liberty Hill Rd;38601
+Nov 20, 2024;1 year;1GNDT13W3W2249640;177441287;Chevrolet;Blazer;2010
+Carol Uber;201 Railroad Ave;38802
+Oct 15, 2024;1 year;2173;1986;false
+Larry Collins;1230 County 400 Rd;38606
+Aug 27, 2024;30 year;687-22-1447;012059545;49;1000000
+Mar 05, 2025;6 month;5NPEC4ABXDH539433;012059545;Hyundai;Sonata;2022
+Jacqueline Kilmer;415 Arbor St;38125
+Feb 26, 2025;1 year;WDBRF40J43F433102;659885019;Mercedes Benz;C Class;2024
+Jul 10, 2024;1 year;1755;2001;false
+Mary Elizabeth Turner;2400 Pine Tree Rd;38652
+Jun 20, 2021;20 year;612-83-9915;306825409;55;500000
